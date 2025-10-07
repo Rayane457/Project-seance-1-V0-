@@ -1,0 +1,17 @@
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# Build
+bin/
+target/
+out/
+build/
+.gradle/
+
+# OS / divers
+.DS_Store
+Thumbs.db
+*.log
